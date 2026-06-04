@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celutron — Servicio Técnico de Celulares en Guayaquil Norte, Los Sauces</title>
+  <meta name="description" content="Servicio técnico de celulares en Guayaquil Norte, Los Sauces. Cambio de display, pin de carga, baterías y más. +10 años de experiencia. Presupuesto sin compromiso.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Celutron">
+  <link rel="canonical" href="https://celutron.net/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:site_name" content="Celutron">
+  <meta property="og:title" content="Celutron — Servicio Técnico de Celulares en Guayaquil Norte">
+  <meta property="og:description" content="Reparación de celulares en Guayaquil Norte. Display, pin de carga, baterías y servicio técnico general. +10 años de experiencia.">
+  <meta property="og:image" content="celutron-sinaire.webp">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Celutron - Líder en Reparación de Celulares">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Celutron — Servicio Técnico de Celulares">
+  <meta name="twitter:description" content="Reparación de celulares en Guayaquil Norte. +10 años de experiencia.">
+  <meta name="twitter:image" content="celutron-sinaire.webp">
+
+  <meta name="theme-color" content="#132240">
+  <link rel="icon" type="image/webp" href="logo-celutron-fondo.webp">
+  <link rel="apple-touch-icon" href="logo-celutron-fondo.webp">
+
+  <!-- Preload critical assets -->
+  <link rel="preload" href="celutron-letrasblancas.webp" as="image" type="image/webp">
+  <link rel="preload" href="celutron-sinaire.webp" as="image" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Celutron",
+    "description": "Servicio técnico de celulares en Guayaquil Norte, Los Sauces. Cambio de display, pin de carga, baterías y más.",
+    "image": "celutron-sinaire.webp",
+    "telephone": "+593991677343",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guayaquil",
+      "addressRegion": "Guayas",
+      "addressCountry": "EC",
+      "streetAddress": "Los Sauces, Guayaquil Norte"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-2.1094",
+      "longitude": "-79.9241"
+    },
+    "url": "https://celutron.net",
+    "priceRange": "$$",
+    "openingHours": "Mo-Sa 09:00-18:00",
+    "sameAs": [
+      "https://www.facebook.com/CelutronEc/"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "50"
+    }
+  }
+  </script>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1F2937;
+      line-height: 1.6;
+      background: #F4F4F4;
+      overflow-x: hidden;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 16px 32px; border-radius: 12px; font-weight: 700;
+      font-size: 1rem; transition: all .3s; border: none; cursor: pointer;
+      position: relative; overflow: hidden;
+    }
+    .btn::after { content: ''; position: absolute; inset: 0; background: rgba(255,255,255,.15); opacity: 0; transition: .3s; }
+    .btn:hover::after { opacity: 1; }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,.15); }
+
+    .btn-primary { background: #2D96DC; color: #fff; }
+    .btn-secondary {
+      background: rgba(255,255,255,.08); color: #fff; border: 1.5px solid rgba(255,255,255,.2);
+      backdrop-filter: blur(4px);
+    }
+    .btn-secondary:hover { border-color: #2D96DC; }
+
+    /* HEADER */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 12px 0; transition: background .4s, box-shadow .4s;
+    }
+    header.scrolled { background: rgba(19,34,64,.95); backdrop-filter: blur(12px); box-shadow: 0 4px 30px rgba(0,0,0,.1); }
+    header .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo-link {
+      display: flex; align-items: center; gap: 10px;
+      position: relative;
+      animation: logo-slide-in .8s cubic-bezier(.34,1.56,.64,1) both;
+    }
+    .logo-link img {
+      height: 36px; width: auto; max-width: 180px;
+      transition: transform .4s cubic-bezier(.34,1.56,.64,1), filter .4s;
+      filter: drop-shadow(0 0 8px rgba(45,150,220,.35)) drop-shadow(0 0 20px rgba(45,150,220,.15));
+      animation: logo-glow-pulse 3s ease-in-out infinite;
+    }
+    .logo-link::after {
+      content: ''; position: absolute; inset: -4px -8px;
+      background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.25) 45%, rgba(255,255,255,.4) 50%, rgba(255,255,255,.25) 55%, transparent 60%);
+      background-size: 250% 100%;
+      border-radius: 8px;
+      pointer-events: none;
+      animation: logo-shimmer 4s ease-in-out infinite 1.2s;
+    }
+    .logo-link:hover img {
+      transform: scale(1.1) rotate(-2deg);
+      filter: drop-shadow(0 0 14px rgba(45,150,220,.6)) drop-shadow(0 0 30px rgba(45,150,220,.3)) brightness(1.15);
+    }
+    @keyframes logo-slide-in {
+      0% { opacity: 0; transform: translateX(-30px) scale(.8); }
+      100% { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    @keyframes logo-glow-pulse {
+      0%, 100% { filter: drop-shadow(0 0 8px rgba(45,150,220,.35)) drop-shadow(0 0 20px rgba(45,150,220,.15)); }
+      50% { filter: drop-shadow(0 0 14px rgba(45,150,220,.55)) drop-shadow(0 0 32px rgba(45,150,220,.25)); }
+    }
+    @keyframes logo-shimmer {
+      0% { background-position: 200% center; }
+      100% { background-position: -200% center; }
+    }
+    .logo-text { color: #fff; font-size: 1.2rem; font-weight: 800; letter-spacing: -.5px; display: none; }
+    .logo-text span { color: #2D96DC; }
+
+    .nav-menu { display: flex; align-items: center; gap: 24px; }
+    .nav-menu a {
+      color: rgba(255,255,255,.7); font-size: .9rem; font-weight: 500;
+      transition: color .3s; position: relative;
+    }
+    .nav-menu a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+      background: #2D96DC; transition: width .3s;
+    }
+    .nav-menu a:hover { color: #fff; }
+    .nav-menu a:hover::after { width: 100%; }
+
+    .btn-whatsapp-nav {
+      background: #25D366; color: #fff !important; padding: 10px 20px;
+      border-radius: 30px; font-weight: 600; display: flex; align-items: center; gap: 6px;
+      transition: transform .3s, box-shadow .3s !important;
+    }
+    .btn-whatsapp-nav:hover { transform: translateY(-2px) !important; box-shadow: 0 8px 20px rgba(37,211,102,.3); }
+    .btn-whatsapp-nav::after { display: none !important; }
+
+    /* HERO */
+    .hero {
+      background: #132240;
+      min-height: 100vh;
+      display: flex; align-items: center;
+      padding: 80px 0 100px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(45,150,220,.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 50%, rgba(37,211,102,.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+      position: relative; z-index: 1;
+    }
+
+    .hero-content { padding-right: 20px; }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(45,150,220,.15); color: #2D96DC;
+      padding: 8px 16px; border-radius: 30px; font-size: .8rem; font-weight: 600;
+      margin-bottom: 20px; border: 1px solid rgba(45,150,220,.2);
+    }
+    .hero-tag .pulse { width: 8px; height: 8px; background: #2D96DC; border-radius: 50%; animation: pulse-dot 1.5s infinite; }
+
+    @keyframes pulse-dot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .5; transform: scale(1.5); } }
+
+    .hero h1 {
+      font-size: 3.2rem; line-height: 1.1; color: #fff; font-weight: 900; margin-bottom: 16px;
+    }
+    .hero h1 span { color: #2D96DC; position: relative; display: inline; }
+    .hero h1 span::after {
+      content: ''; position: absolute; bottom: 4px; left: 0; right: 0; height: 8px;
+      background: rgba(45,150,220,.2); border-radius: 4px;
+    }
+    .hero p {
+      font-size: 1.1rem; color: rgba(255,255,255,.65); line-height: 1.7; margin-bottom: 32px;
+      max-width: 480px;
+    }
+    .hero-stats {
+      display: flex; gap: 40px; margin-top: 40px; padding: 24px 0;
+      border-top: 1px solid rgba(255,255,255,.08);
+      border-bottom: 1px solid rgba(255,255,255,.04);
+    }
+    .hero-stat { transition: transform .3s ease; }
+    .hero-stat:hover { transform: translateY(-8px); }
+    .hero-stat .num {
+      font-size: 1.8rem; font-weight: 900; color: #2D96DC;
+      display: inline-flex; gap: 1px;
+      text-shadow: 0 0 20px rgba(45,150,220,.2);
+    }
+    .hero-stat .num .char {
+      display: inline-block;
+      animation: char-drop .5s cubic-bezier(.68,-0.55,.27,1.55) both;
+    }
+    .hero-stat .label { 
+      font-size: .85rem; color: rgba(255,255,255,.6); font-weight: 500;
+      margin-top: 4px; text-transform: uppercase; letter-spacing: .5px; display: block;
+    }
+
+    @keyframes char-drop {
+      0% { transform: translateY(-60px); opacity: 0; }
+      60% { transform: translateY(4px); opacity: 1; }
+      80% { transform: translateY(-2px); }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    /* SHOWCASE MASCOTA */
+    .hero-showcase {
+      position: relative;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 24px;
+      background: radial-gradient(ellipse at 50% 50%, rgba(45,150,220,.08) 0%, rgba(15,26,56,.6) 60%, #0F1A38 100%);
+      border: 1px solid rgba(45,150,220,.15);
+      box-shadow: 0 30px 80px rgba(0,0,0,.4), inset 0 0 80px rgba(45,150,220,.03);
+    }
+
+    /* Glow rings */
+    .showcase-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 1.5px solid rgba(45,150,220,.12);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    .showcase-ring-1 {
+      width: 280px; height: 280px;
+      animation: ring-pulse 4s ease-in-out infinite;
+    }
+    .showcase-ring-2 {
+      width: 380px; height: 380px;
+      border-color: rgba(45,150,220,.07);
+      animation: ring-pulse 4s ease-in-out 1.3s infinite;
+    }
+    .showcase-ring-3 {
+      width: 480px; height: 480px;
+      border-color: rgba(45,150,220,.04);
+      animation: ring-pulse 4s ease-in-out 2.6s infinite;
+    }
+    @keyframes ring-pulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+      50% { transform: translate(-50%, -50%) scale(1.08); opacity: .5; }
+    }
+
+    /* Sparkle particles */
+    .showcase-particle {
+      position: absolute;
+      width: 6px; height: 6px;
+      background: #2D96DC;
+      border-radius: 50%;
+      opacity: 0;
+      pointer-events: none;
+      animation: showcase-sparkle 4s ease-in-out infinite;
+      box-shadow: 0 0 10px rgba(45,150,220,.6), 0 0 20px rgba(45,150,220,.3);
+    }
+    @keyframes showcase-sparkle {
+      0%, 100% { opacity: 0; transform: scale(0) translateY(0); }
+      30% { opacity: .9; transform: scale(1.2) translateY(-10px); }
+      70% { opacity: .6; transform: scale(.8) translateY(-20px); }
+    }
+
+    /* Main logo */
+    .showcase-logo-wrapper {
+      position: relative; z-index: 5;
+      animation: mascot-float 4s ease-in-out infinite;
+    }
+    .showcase-logo {
+      width: 280px; height: auto;
+      filter: drop-shadow(0 10px 40px rgba(45,150,220,.25)) drop-shadow(0 0 60px rgba(45,150,220,.1));
+      transition: transform .5s cubic-bezier(.34,1.56,.64,1), filter .5s;
+    }
+    .showcase-logo-wrapper:hover .showcase-logo {
+      transform: scale(1.08) rotate(-3deg);
+      filter: drop-shadow(0 14px 50px rgba(45,150,220,.4)) drop-shadow(0 0 80px rgba(45,150,220,.2));
+    }
+    @keyframes mascot-float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+
+    /* Trust badges */
+    .showcase-badge {
+      position: absolute; z-index: 10;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(0,0,0,.55);
+      backdrop-filter: blur(12px);
+      color: #fff; font-size: .8rem; font-weight: 600;
+      padding: 10px 18px; border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.1);
+      white-space: nowrap;
+      box-shadow: 0 8px 24px rgba(0,0,0,.3);
+    }
+    .showcase-badge-icon { font-size: 1.1rem; }
+    .showcase-badge-top {
+      top: 20px; right: 20px;
+      animation: badge-slide-in .8s .6s cubic-bezier(.34,1.56,.64,1) both;
+    }
+    .showcase-badge-bottom {
+      bottom: 20px; left: 20px;
+      animation: badge-slide-in .8s 1s cubic-bezier(.34,1.56,.64,1) both;
+    }
+    @keyframes badge-slide-in {
+      0% { opacity: 0; transform: translateY(20px) scale(.8); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+
+    /* SERVICIOS */
+    .servicios { padding: 80px 0 40px; background: #fff; }
+    .section-header { text-align: center; }
+    .section-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, rgba(45,150,220,.15), rgba(45,150,220,.05));
+      color: #132240; padding: 8px 18px; border-radius: 30px;
+      font-size: .85rem; font-weight: 700; margin-bottom: 16px;
+      border: 1px solid rgba(45,150,220,.2);
+    }
+    .section-title {
+      font-size: 2.4rem; font-weight: 800; line-height: 1.2; margin-bottom: 16px;
+    }
+    .section-title span { color: #2D96DC; }
+    .section-subtitle {
+      color: #6B7280; max-width: 540px; font-size: 1.05rem; line-height: 1.7;
+      margin: 0 auto;
+    }
+    .grid-servicios {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;
+      margin-top: 50px;
+    }
+    .card {
+      background: #F4F4F4; border-radius: 16px; padding: 32px;
+      border: 1px solid #E5E7EB; transition: all .4s; position: relative; overflow: hidden;
+    }
+    .card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: #2D96DC; transform: scaleX(0); transform-origin: left; transition: transform .4s;
+    }
+    .card:hover::before { transform: scaleX(1); }
+    .card:hover {
+      transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,.08);
+      border-color: #2D96DC;
+    }
+    .card-icon {
+      width: 80px; height: 80px; border-radius: 20px;
+      background: rgba(45,150,220,.1); display: flex;
+      align-items: center; justify-content: center;
+      margin-bottom: 20px; transition: all .4s;
+    }
+    .card-icon i svg { stroke: #2D96DC; }
+    .card:hover .card-icon {
+      background: #2D96DC; transform: scale(1.1) rotate(-6deg);
+    }
+    .card:hover .card-icon i svg { stroke: #fff; }
+    .card h3 { font-size: 1.15rem; font-weight: 700; color: #132240; margin-bottom: 10px; }
+    .card p { font-size: .9rem; color: #6B7280; line-height: 1.7; }
+    .card-badge {
+      display: inline-block; background: rgba(45,150,220,.1); color: #2D96DC;
+      font-size: .7rem; font-weight: 600; padding: 3px 10px; border-radius: 12px;
+      margin-top: 12px;
+    }
+
+    /* COMO FUNCIONA */
+    .como-funciona {
+      padding: 80px 0 60px;
+      background: #132240;
+      position: relative;
+      overflow: hidden;
+    }
+    .como-funciona::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 30% 0%, rgba(45,150,220,.06) 0%, transparent 50%),
+        radial-gradient(ellipse at 70% 100%, rgba(37,211,102,.04) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .como-funciona .section-tag { background: rgba(45,150,220,.1); color: #2D96DC; border-color: rgba(45,150,220,.2); }
+    .como-funciona .section-title { color: #fff; }
+    .como-funciona .section-title span { color: #2D96DC; }
+    .como-funciona .section-subtitle { color: rgba(255,255,255,.55); }
+
+    .steps {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+      margin-top: 50px; position: relative;
+    }
+    .steps::before {
+      content: ''; position: absolute;
+      top: 60px; left: 16.66%; right: 16.66%; height: 2px;
+      background: repeating-linear-gradient(90deg, rgba(45,150,220,.3) 0px, rgba(45,150,220,.3) 8px, transparent 8px, transparent 16px);
+      z-index: 0;
+    }
+    .step {
+      text-align: center; position: relative; z-index: 1;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: 20px;
+      padding: 40px 24px 32px;
+      backdrop-filter: blur(8px);
+      transition: all .4s cubic-bezier(.25,.46,.45,.94);
+    }
+    .step:hover {
+      transform: translateY(-10px);
+      background: rgba(255,255,255,.07);
+      border-color: rgba(45,150,220,.25);
+      box-shadow: 0 20px 60px rgba(0,0,0,.3), 0 0 40px rgba(45,150,220,.06);
+    }
+    .step-icon {
+      width: 80px; height: 80px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 20px; font-size: 2rem; position: relative;
+      background: rgba(45,150,220,.08);
+      border: 2px solid rgba(45,150,220,.2);
+      transition: all .4s;
+    }
+    .step-icon::after {
+      content: ''; position: absolute; inset: -6px;
+      border-radius: 50%; border: 2px dashed rgba(45,150,220,.15);
+      animation: spin-slow 12s linear infinite;
+    }
+    .step:hover .step-icon {
+      background: rgba(45,150,220,.15);
+      border-color: #2D96DC;
+      transform: scale(1.1);
+      box-shadow: 0 0 30px rgba(45,150,220,.2);
+    }
+    @keyframes spin-slow { to { transform: rotate(360deg); } }
+    .step-num {
+      position: absolute; top: -18px; left: 20px;
+      width: 40px; height: 40px; border-radius: 50%;
+      background: #2D96DC; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; font-weight: 900; z-index: 3;
+      box-shadow: 0 4px 16px rgba(45,150,220,.35);
+      border: 3px solid #132240;
+    }
+    .step h4 {
+      font-weight: 700; margin-bottom: 10px; color: #fff;
+      font-size: 1.1rem;
+    }
+    .step p {
+      font-size: .9rem; color: rgba(255,255,255,.5);
+      max-width: 260px; margin: 0 auto; line-height: 1.7;
+    }
+    @media (max-width: 768px) {
+      .steps { grid-template-columns: 1fr; max-width: 400px; margin: 50px auto 0; }
+      .steps::before { display: none; }
+    }
+
+    /* RESEÑAS */
+    .resenas {
+      padding: 80px 0;
+      background: #F4F4F4;
+      overflow: hidden;
+      position: relative;
+    }
+    .resenas-header { text-align: center; margin-bottom: 16px; }
+    .google-badge {
+      display: inline-flex; align-items: center; gap: 16px;
+      background: #fff;
+      padding: 14px 28px; border-radius: 16px;
+      border: 1px solid #E5E7EB;
+      box-shadow: 0 4px 20px rgba(0,0,0,.06);
+      margin-top: 24px;
+    }
+    .google-badge-logo { font-size: 2rem; line-height: 1; }
+    .google-badge-info { text-align: left; }
+    .google-badge-stars { color: #FBC305; font-size: 1.1rem; letter-spacing: 2px; }
+    .google-badge-text { font-size: .8rem; color: #6B7280; font-weight: 500; }
+    .google-badge-text strong { color: #132240; font-weight: 800; font-size: .95rem; }
+
+    .marquee-wrapper { position: relative; margin-top: 40px; }
+    .marquee-wrapper::before,
+    .marquee-wrapper::after {
+      content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 2;
+      pointer-events: none;
+    }
+    .marquee-wrapper::before { left: 0; background: linear-gradient(90deg, #F4F4F4, transparent); }
+    .marquee-wrapper::after { right: 0; background: linear-gradient(270deg, #F4F4F4, transparent); }
+    .marquee-track {
+      display: flex; gap: 20px;
+      animation: marquee-scroll 35s linear infinite;
+      width: max-content;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .review-card {
+      flex-shrink: 0; width: 320px;
+      background: #fff; border-radius: 16px; padding: 24px;
+      border: 1px solid #E5E7EB; transition: all .3s; cursor: default;
+    }
+    .review-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0,0,0,.08);
+      border-color: #2D96DC;
+    }
+    .review-card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .review-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: .95rem; color: #fff;
+    }
+    .review-name { font-weight: 700; font-size: .95rem; color: #132240; }
+    .review-date { font-size: .75rem; color: #9CA3AF; }
+    .review-stars { color: #FBC305; font-size: .85rem; letter-spacing: 1px; margin-bottom: 10px; }
+    .review-text { font-size: .88rem; color: #4B5563; line-height: 1.65; }
+    .review-google {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: .7rem; color: #9CA3AF; margin-top: 12px; font-weight: 500;
+    }
+
+    /* COBERTURA */
+    .cobertura { padding: 40px 0 80px; background: #fff; text-align: center; }
+    .cobertura-badges { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+    .cobertura-badges span {
+      background: #F4F4F4; padding: 10px 20px; border-radius: 30px;
+      font-size: .9rem; font-weight: 500; color: #132240;
+      border: 1px solid #E5E7EB; transition: all .3s;
+    }
+    .cobertura-badges span:hover { border-color: #2D96DC; background: rgba(45,150,220,.05); }
+
+    /* CTA FINAL */
+    .cta-final {
+      background: #0F1A38; padding: 100px 0; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .cta-final::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(45,150,220,.1) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 50%, rgba(37,211,102,.06) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .cta-final::after {
+      content: ''; position: absolute;
+      width: 300px; height: 300px; border-radius: 50%;
+      background: rgba(45,150,220,.04);
+      top: -100px; right: -50px;
+      filter: blur(60px);
+      pointer-events: none;
+    }
+    .cta-final .container { position: relative; z-index: 1; }
+    .cta-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;
+      text-align: left;
+    }
+    .cta-content h2 {
+      color: #fff; font-size: 2.6rem; font-weight: 900; line-height: 1.15; margin-bottom: 16px;
+    }
+    .cta-content h2 span { color: #2D96DC; }
+    .cta-content p {
+      color: rgba(255,255,255,.55); font-size: 1.05rem; line-height: 1.7;
+      max-width: 440px; margin-bottom: 32px;
+    }
+    .cta-content .btn-primary {
+      font-size: 1.15rem; padding: 20px 44px;
+      box-shadow: 0 8px 30px rgba(45,150,220,.25);
+      border-radius: 14px;
+    }
+    .cta-trust {
+      display: flex; align-items: center; gap: 10px;
+      margin-top: 20px; color: rgba(255,255,255,.4);
+      font-size: .85rem;
+    }
+    .cta-trust span { color: #25D366; font-weight: 600; }
+
+    .promo-card {
+      position: relative;
+      background: linear-gradient(145deg, rgba(45,150,220,.08), rgba(255,255,255,.03));
+      border: 1.5px solid rgba(45,150,220,.2);
+      border-radius: 24px; padding: 40px 32px; text-align: center;
+      backdrop-filter: blur(10px); overflow: hidden;
+    }
+    .promo-card::before {
+      content: ''; position: absolute; inset: -2px;
+      border-radius: 26px; padding: 2px;
+      background: conic-gradient(from 0deg, #2D96DC, transparent, #2D96DC, transparent, #2D96DC);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude;
+      animation: spin-border 4s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes spin-border { to { transform: rotate(360deg); } }
+    .promo-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #2D96DC; color: #fff;
+      padding: 8px 20px; border-radius: 30px;
+      font-size: .85rem; font-weight: 800;
+      margin-bottom: 20px;
+      animation: pulse-badge 2s ease-in-out infinite;
+      text-transform: uppercase; letter-spacing: .5px;
+    }
+    @keyframes pulse-badge {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(45,150,220,.4); }
+      50% { transform: scale(1.05); box-shadow: 0 0 20px 6px rgba(45,150,220,.2); }
+    }
+    .promo-discount {
+      font-size: 4rem; font-weight: 900; color: #fff;
+      line-height: 1; margin-bottom: 4px;
+    }
+    .promo-discount-label {
+      font-size: 1.3rem; font-weight: 700; color: #2D96DC;
+      margin-bottom: 8px;
+    }
+    .promo-desc {
+      color: rgba(255,255,255,.5); font-size: .95rem;
+      line-height: 1.6; margin-bottom: 24px;
+    }
+    .promo-code-box {
+      display: inline-flex; align-items: center; gap: 12px;
+      background: rgba(0,0,0,.4); border: 2px dashed rgba(45,150,220,.35);
+      border-radius: 14px; padding: 14px 24px;
+    }
+    .promo-code {
+      font-family: 'Inter', monospace; font-size: 1.4rem; font-weight: 900;
+      color: #2D96DC; letter-spacing: 3px;
+    }
+    .promo-copy-btn {
+      background: rgba(45,150,220,.15); border: 1px solid rgba(45,150,220,.3);
+      color: #2D96DC; padding: 8px 16px; border-radius: 8px;
+      font-size: .8rem; font-weight: 700; cursor: pointer;
+      transition: all .3s;
+    }
+    .promo-copy-btn:hover { background: #2D96DC; color: #fff; }
+    .promo-valid { display: block; margin-top: 14px; font-size: .75rem; color: rgba(255,255,255,.3); }
+    .promo-sparkle {
+      position: absolute; width: 6px; height: 6px;
+      background: #2D96DC; border-radius: 50%;
+      opacity: 0; pointer-events: none;
+    }
+    .promo-sparkle:nth-child(1) { top: 15%; left: 10%; animation: sparkle 3s 0s infinite; }
+    .promo-sparkle:nth-child(2) { top: 25%; right: 12%; animation: sparkle 3s .6s infinite; }
+    .promo-sparkle:nth-child(3) { bottom: 20%; left: 15%; animation: sparkle 3s 1.2s infinite; }
+    .promo-sparkle:nth-child(4) { bottom: 30%; right: 8%; animation: sparkle 3s 1.8s infinite; }
+    @keyframes sparkle {
+      0%, 100% { opacity: 0; transform: scale(0); }
+      50% { opacity: .8; transform: scale(1); }
+    }
+    @media (max-width: 768px) {
+      .cta-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+      .cta-content h2 { font-size: 1.8rem; }
+      .cta-content p { margin: 0 auto 32px; }
+      .cta-trust { justify-content: center; }
+      .promo-discount { font-size: 3.5rem; }
+    }
+
+    /* FOOTER */
+    footer {
+      background: #132240; padding: 40px 0 32px; text-align: center;
+      border-top: 1px solid rgba(255,255,255,.06);
+    }
+    footer p { color: rgba(255,255,255,.4); font-size: .85rem; }
+    .footer-social { display: flex; justify-content: center; gap: 32px; margin-bottom: 24px; flex-wrap: wrap; }
+    .footer-social-link {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: rgba(255,255,255,.5); font-size: .9rem; font-weight: 500; transition: color .3s;
+    }
+    .footer-social-link svg { width: 22px; height: 22px; fill: rgba(255,255,255,.4); transition: fill .3s; flex-shrink: 0; }
+    .footer-social-link:hover svg.icon-instagram { fill: #E1306C; }
+    .footer-social-link:hover svg.icon-facebook { fill: #1877F2; }
+    .footer-social-link:hover svg.icon-whatsapp { fill: #25D366; }
+    .footer-social-link:hover { color: #fff; }
+    .footer-social-link .social-handle { font-size: .9rem; color: rgba(255,255,255,.4); transition: color .3s; }
+    .footer-social-link:hover .social-handle { color: #fff; }
+
+    /* ANIMACIONES AOS */
+    [data-aos="fade-up"] { transform: translateY(40px); opacity: 0; transition: .6s ease; }
+    [data-aos="fade-up"].aos-animate { transform: translateY(0); opacity: 1; }
+    [data-aos="fade-left"] { transform: translateX(-40px); opacity: 0; transition: .6s ease; }
+    [data-aos="fade-left"].aos-animate { transform: translateX(0); opacity: 1; }
+    [data-aos="fade-right"] { transform: translateX(40px); opacity: 0; transition: .6s ease; }
+    [data-aos="fade-right"].aos-animate { transform: translateX(0); opacity: 1; }
+    [data-aos="zoom-in"] { transform: scale(.9); opacity: 0; transition: .5s ease; }
+    [data-aos="zoom-in"].aos-animate { transform: scale(1); opacity: 1; }
+
+    /* MOBILE */
+    .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .menu-toggle span { display: block; width: 22px; height: 2px; background: #fff; border-radius: 2px; transition: .3s; }
+
+    @media (max-width: 768px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero { min-height: auto; padding: 100px 0 60px; }
+      .hero h1 { font-size: 2.2rem; }
+      .hero-showcase { height: 350px; }
+      .showcase-logo { width: 200px; }
+      .showcase-ring-1 { width: 200px; height: 200px; }
+      .showcase-ring-2 { width: 280px; height: 280px; }
+      .showcase-ring-3 { width: 350px; height: 350px; }
+      .hero-content { padding-right: 0; }
+      .hero-stats { gap: 24px 30px; flex-wrap: wrap; margin-top: 32px; }
+      .hero-stat .num { font-size: 1.6rem; }
+      .section-title { font-size: 1.8rem; }
+      .nav-menu { display: none; }
+      .menu-toggle { display: flex; }
+      .nav-menu.open {
+        display: flex; flex-direction: column; position: fixed; top: 64px;
+        left: 0; right: 0; background: rgba(19,34,64,.98); backdrop-filter: blur(12px);
+        padding: 20px; gap: 16px; border-top: 1px solid rgba(255,255,255,.05);
+      }
+      .cta-final { padding: 60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header id="header">
+    <div class="container">
+      <a href="/" class="logo-link">
+        <picture>
+          <source srcset="celutron-letrasblancas.webp" type="image/webp">
+          <img src="celutron-letrasblancas.png" alt="Celutron" width="180" height="36">
+        </picture>
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/593991677343" class="btn-whatsapp-nav" target="_blank">WhatsApp</a>
+      </nav>
+      <button class="menu-toggle" onclick="document.getElementById('navMenu').classList.toggle('open')" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="pulse"></span> Servicio técnico en Guayaquil Norte
+          </div>
+          <h1>¿Tu celular está dañado? <br><span>Reparamos tu equipo en el día</span></h1>
+          <p>Más de 10 años reparando celulares en Los Sauces. Display, pin de carga, baterías y más. Presupuesto sin compromiso.</p>
+          <div class="hero-cta">
+            <a href="agendar.html" class="btn btn-primary">📱 Agendar reparación</a>
+            <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="num">+10</div><div class="label">Años experiencia</div></div>
+            <div class="hero-stat"><div class="num">+500</div><div class="label">Equipos reparados</div></div>
+            <div class="hero-stat"><div class="num">1h</div><div class="label">Diagnóstico exprés</div></div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" id="heroShowcase">
+          <!-- Animated glow rings -->
+          <div class="showcase-ring showcase-ring-1"></div>
+          <div class="showcase-ring showcase-ring-2"></div>
+          <div class="showcase-ring showcase-ring-3"></div>
+          <!-- Floating sparkle particles -->
+          <div class="showcase-particle" style="top:10%;left:15%;animation-delay:0s"></div>
+          <div class="showcase-particle" style="top:20%;right:10%;animation-delay:.8s"></div>
+          <div class="showcase-particle" style="bottom:25%;left:10%;animation-delay:1.6s"></div>
+          <div class="showcase-particle" style="bottom:15%;right:20%;animation-delay:2.4s"></div>
+          <div class="showcase-particle" style="top:50%;left:5%;animation-delay:3.2s"></div>
+          <div class="showcase-particle" style="top:35%;right:5%;animation-delay:1.2s"></div>
+          <!-- Main mascot logo -->
+          <div class="showcase-logo-wrapper">
+            <picture>
+              <source srcset="celutron-sinaire.webp" type="image/webp">
+              <img src="celutron-sinaire.png" alt="Celutron — Líder en Reparación" class="showcase-logo" width="280" height="310" loading="eager">
+            </picture>
+          </div>
+          <!-- Trust badges -->
+          <div class="showcase-badge showcase-badge-top">
+            <span class="showcase-badge-icon">🛡️</span>
+            <span>Garantía en cada reparación</span>
+          </div>
+          <div class="showcase-badge showcase-badge-bottom">
+            <span class="showcase-badge-icon">⚡</span>
+            <span>Reparación en el día</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">🔧 Servicios</span>
+        <h2 class="section-title">Todo lo que <span>reparamos</span></h2>
+        <p class="section-subtitle">Expertos en reparación de celulares en <strong>Los Sauces, Guayaquil Norte</strong>.</p>
+      </div>
+      <div class="grid-servicios">
+        <div class="card" data-aos="fade-up">
+          <span class="card-icon"><i data-lucide="smartphone" size="40" stroke-width="1.5"></i></span>
+          <h3>Cambio de Display</h3>
+          <p>Pantalla rota o quebrada? Cambiamos el display de tu celular con repuestos de calidad. Trabajamos todas las marcas y modelos.</p>
+          <span class="card-badge">🔧 Reparación rápida</span>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <span class="card-icon"><i data-lucide="zap" size="40" stroke-width="1.5"></i></span>
+          <h3>Pin de Carga</h3>
+          <p>¿No carga o carga intermitente? Cambio de pin de carga en el día. Especialidad principal de Celutron con más de 10 años de experiencia.</p>
+          <span class="card-badge">🔧 Especialidad</span>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <span class="card-icon"><i data-lucide="battery-charging" size="40" stroke-width="1.5"></i></span>
+          <h3>Baterías</h3>
+          <p>Batería hinchada o que no dura? Reemplazo de baterías originales y compatibles para todas las marcas.</p>
+          <span class="card-badge">🔧 Reparación rápida</span>
+        </div>
+        <div class="card" data-aos="fade-up">
+          <span class="card-icon"><i data-lucide="wrench" size="40" stroke-width="1.5"></i></span>
+          <h3>Servicio Técnico General</h3>
+          <p>Diagnóstico profesional de fallas: micrófono, cámara, altavoz, botones, no enciende, se mojó. Presupuesto sin compromiso.</p>
+          <span class="card-badge">🔧 Diagnóstico incluido</span>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <span class="card-icon"><i data-lucide="shopping-bag" size="40" stroke-width="1.5"></i></span>
+          <h3>Accesorios</h3>
+          <p>Fundas, cargadores, protectores de pantalla, audífonos y más. Variedad de modelos y colores para tu equipo.</p>
+          <span class="card-badge">📦 Variedad de modelos</span>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <span class="card-icon"><i data-lucide="truck" size="40" stroke-width="1.5"></i></span>
+          <h3>Delivery a Domicilio</h3>
+          <p>¿No puedes venir? Coordinamos la recogida y entrega de tu equipo a domicilio en el norte de Guayaquil.</p>
+          <span class="card-badge">🚚 Servicio a domicilio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="como-funciona" id="como-funciona">
+    <div class="container">
+      <div data-aos="fade-up" style="text-align:center">
+        <span class="section-tag">📋 Así funciona</span>
+        <h2 class="section-title">En <span>3 pasos</span> tienes tu celular listo</h2>
+        <p class="section-subtitle" style="margin:0 auto">Rápido, seguro y con garantía.</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-aos="fade-up">
+          <div class="step-num">1</div>
+          <div class="step-icon">📱</div>
+          <h4>Trae tu equipo</h4>
+          <p>Visítanos en nuestra tienda en Los Sauces o agenda una cita para recibirte sin filas.</p>
+        </div>
+        <div class="step" data-aos="fade-up" data-aos-delay="150">
+          <div class="step-num">2</div>
+          <div class="step-icon">🔍</div>
+          <h4>Diagnosticamos</h4>
+          <p>Revisamos tu equipo, te explicamos el problema y te damos un presupuesto claro sin compromiso.</p>
+        </div>
+        <div class="step" data-aos="fade-up" data-aos-delay="300">
+          <div class="step-num">3</div>
+          <div class="step-icon">✅</div>
+          <h4>Reparamos y listo</h4>
+          <p>Reparamos tu celular en el menor tiempo posible y te entregamos funcionando con garantía.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section class="resenas" id="resenas">
+    <div class="container">
+      <div class="resenas-header" data-aos="fade-up">
+        <span class="section-tag">⭐ Reseñas</span>
+        <h2 class="section-title">Lo que dicen <span>nuestros clientes</span></h2>
+        <p class="section-subtitle" style="margin:0 auto">Clientes satisfechos en Guayaquil Norte</p>
+        <div class="google-badge">
+          <span class="google-badge-logo">
+            <svg width="28" height="28" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C12.955 4 4 12.955 4 24s8.955 20 20 20s20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238A11.91 11.91 0 0 1 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303a12.04 12.04 0 0 1-4.087 5.571l.003-.002l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>
+          </span>
+          <div class="google-badge-info">
+            <div class="google-badge-stars">★★★★★</div>
+            <div class="google-badge-text"><strong>4.8</strong> · +50 reseñas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee-wrapper">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="review-card">
+          <div class="review-card-header">
+            <div class="review-avatar" style="background:#2D96DC">CA</div>
+            <div><div class="review-name">Carlos A.</div><div class="review-date">Hace 1 semana</div></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Excelente servicio. Le cambiaron el display a mi Samsung y quedó perfecto. Rápidos y precio justo. Recomendados.</p>
+          <span class="review-google">📍 Google Reviews</span>
+        </div>
+        <div class="review-card">
+          <div class="review-card-header">
+            <div class="review-avatar" style="background:#25D366">MG</div>
+            <div><div class="review-name">María G.</div><div class="review-date">Hace 2 semanas</div></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Mi celular no cargaba, pensé que era la batería pero era el pin de carga. Lo arreglaron en el momento y a buen precio.</p>
+          <span class="review-google">📍 Google Reviews</span>
+        </div>
+        <div class="review-card">
+          <div class="review-card-header">
+            <div class="review-avatar" style="background:#F4A261">PR</div>
+            <div><div class="review-name">Pedro R.</div><div class="review-date">Hace 3 semanas</div></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Buen servicio técnico, me explicaron bien cuál era el problema y no me cobraron el diagnóstico. Volveré sin duda.</p>
+          <span class="review-google">📍 Google Reviews</span>
+        </div>
+        <div class="review-card">
+          <div class="review-card-header">
+            <div class="review-avatar" style="background:#E76F51">LM</div>
+            <div><div class="review-name">Laura M.</div><div class="review-date">Hace 1 mes</div></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Le cambiaron la batería a mi iPhone y quedó como nueva. Atención amable y trabajo garantizado. Muy recomendados.</p>
+          <span class="review-google">📍 Google Reviews</span>
+        </div>
+        <div class="review-card">
+          <div class="review-card-header">
+            <div class="review-avatar" style="background:#264653">JV</div>
+            <div><div class="review-name">Jorge V.</div><div class="review-date">Hace 2 meses</div></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Le compré una funda y cargador a buen precio. Tienen variedad de accesorios. El dueño es muy atento y sabe del tema.</p>
+          <span class="review-google">📍 Google Reviews</span>
+        </div>
+        <div class="review-card">
+          <div class="review-card-header">
+            <div class="review-avatar" style="background:#2A9D8F">AF</div>
+            <div><div class="review-name">Ana F.</div><div class="review-date">Hace 3 semanas</div></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Se mojó mi celular y pensé que no tenía arreglo. Lo revisaron, limpiaron y funcionó. Increíble trabajo, gracias Celutron.</p>
+          <span class="review-google">📍 Google Reviews</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cobertura" id="contacto">
+    <div class="container" data-aos="fade-up">
+      <span class="section-tag">📍 Ubicación</span>
+      <h2 class="section-title">Estamos en <span>Los Sauces</span></h2>
+      <p class="section-subtitle" style="margin:0 auto">Guayaquil Norte. Fácil de llegar, siempre listos para ayudarte.</p>
+      <div class="cobertura-badges">
+        <span>Los Sauces</span>
+        <span>Gabriel Roldos</span>
+        <span>Guayaquil Norte</span>
+        <span>Vía Daule</span>
+        <span>La Florida</span>
+        <span>Monte Bello</span>
+        <span>Pascuales</span>
+        <span>Bastión Popular</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="container" data-aos="fade-up">
+      <div class="cta-grid">
+        <div class="cta-content">
+          <h2>¿Tu celular <span>necesita reparación</span>?</h2>
+          <p>Visítanos en Los Sauces o contáctanos por WhatsApp. Te atenderemos con la mejor calidad y atención.</p>
+          <a href="agendar.html" class="btn btn-primary">📱 Agendar reparación</a>
+          <div class="cta-trust">
+            <span>✅</span> Presupuesto sin compromiso
+          </div>
+        </div>
+        <div class="promo-card">
+          <div class="promo-sparkle"></div>
+          <div class="promo-sparkle"></div>
+          <div class="promo-sparkle"></div>
+          <div class="promo-sparkle"></div>
+          <div class="promo-badge">🎉 Primera vez</div>
+          <div class="promo-discount">-10%</div>
+          <div class="promo-discount-label">de descuento en diagnóstico</div>
+          <p class="promo-desc">En tu primera reparación. Presenta este código al llegar a nuestra tienda:</p>
+          <div class="promo-code-box">
+            <span class="promo-code" id="promoCode">CELUTRON10</span>
+            <button class="promo-copy-btn" onclick="navigator.clipboard.writeText('CELUTRON10');this.textContent='✅ Copiado!';setTimeout(()=>this.textContent='Copiar',2000)">Copiar</button>
+          </div>
+          <small class="promo-valid">Promo por tiempo limitado • Válido para nuevos clientes</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-social">
+        <a href="https://www.facebook.com/CelutronEc/" class="footer-social-link" target="_blank" aria-label="Facebook">
+          <svg class="icon-facebook" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12Z"/></svg>
+          <span class="social-handle">CelutronEc</span>
+        </a>
+        <a href="https://wa.me/593991677343" class="footer-social-link" target="_blank" aria-label="WhatsApp">
+          <svg class="icon-whatsapp" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347ZM12.05 21.785h-.01a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374A9.86 9.86 0 0 1 2.18 12.01C2.18 6.58 6.6 2.16 12.04 2.16c2.634 0 5.108 1.027 6.969 2.89a9.82 9.82 0 0 1 2.893 6.98c-.003 5.43-4.423 9.845-9.852 9.845Zm0 0ZM12.04.16C5.495.16.18 5.474.18 12.01a11.82 11.82 0 0 0 1.583 5.93L0 24l6.233-1.633A11.86 11.86 0 0 0 12.05 24C18.59 24 23.9 18.685 23.903 12.15A11.82 11.82 0 0 0 20.44 3.69 11.77 11.77 0 0 0 12.04.16Z"/></svg>
+          <span class="social-handle">Celutron</span>
+        </a>
+      </div>
+      <p>&copy; 2026 Celutron — Servicio Técnico de Celulares en Guayaquil Norte, Los Sauces</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+    AOS.init({ once: true, duration: 600 });
+
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+
+
+
+    lucide.createIcons();
+
+    document.querySelectorAll('.hero-stat .num').forEach((el, statIdx) => {
+      const text = el.textContent.trim();
+      el.innerHTML = '';
+      text.split('').forEach((ch, charIdx) => {
+        const span = document.createElement('span');
+        span.className = 'char';
+        span.textContent = ch;
+        span.style.animationDelay = (statIdx * .3 + charIdx * .08) + 's';
+        el.appendChild(span);
+      });
+    });
+
+    const marqueeTrack = document.getElementById('marqueeTrack');
+    if (marqueeTrack) {
+      marqueeTrack.innerHTML += marqueeTrack.innerHTML;
+    }
+
+    document.querySelectorAll('.nav-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('navMenu').classList.remove('open');
+      });
+    });
+    });
+  </script>
+</body>
+</html>
